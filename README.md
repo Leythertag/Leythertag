@@ -1,27 +1,15 @@
 ### Hi, I'm Leyth 👋
 
-I do **security research on open-source software.** I find memory-safety bugs in widely-used
-C/C++ libraries — through **manual source-code auditing** and **coverage-guided fuzzing** — then
-write and submit the fixes upstream.
+I build **iOS apps** — and lately I've also been doing some **security research** on open-source software.
 
-- 🔬 **Focus:** memory-corruption vulnerabilities — stack/heap buffer overflows, out-of-bounds
-  reads/writes, and integer overflows in file-format and network parsers.
-- 🛠️ **How:** manual review of hand-written parsers; `libFuzzer` + AddressSanitizer/UBSan with a
-  self-built coverage-guided fuzzing farm; `clang`, DICOM/C++ internals.
-- ✅ **Discipline:** every fix is validated by recompiling the patched code under AddressSanitizer —
-  the crash is gone, valid inputs still parse — and reported via responsible disclosure.
+- 📱 **Apps I build (iOS):**
+  - [**Usual — People Who Get You In**](https://apps.apple.com/us/app/usual-people-who-get-you-in/id6802638685) — keep the people who get you in: the staff, hosts and regulars who get you a table or through the door.
+  - [**Dot — a line a day**](https://apps.apple.com/us/app/dot-a-line-a-day/id6749784556) — a minimalist one-sentence-a-day journal.
+- 🔬 **Security research (on the side):** I find memory-safety bugs in widely-used C/C++ libraries
+  through manual code auditing and coverage-guided fuzzing, then submit the fixes upstream —
+  **11 fixes across GDCM, dcm2niix and TagLib**, including a *remotely-triggerable stack buffer
+  overflow*. 1 merged, the rest under review. Full write-ups →
+  [**Leythertag/security-research**](https://github.com/Leythertag/security-research).
+- 🚀 **Also:** contributed to a **NASA Space Apps Challenge** hackathon project (merged).
 
-#### Selected findings
-
-| Project | Where it runs | Bug | Status |
-|---|---|---|---|
-| **TagLib** | KDE audio-metadata library (Amarok, Clementine, many music apps) | Signed-integer-overflow (UB) in the Shorten decoder | ✅ **Fix merged** — [#1496](https://github.com/taglib/taglib/pull/1496) |
-| **GDCM** | Grassroots DICOM — medical imaging (used by ITK) | **Remotely-triggerable stack buffer overflow** in the DICOM network (ACSE) stack | 🔎 Disclosed, fix under review — [#260](https://github.com/malaterre/GDCM/pull/260) |
-| **GDCM** | " | Heap OOB **write** via CSA-header integer overflow | 🔎 Under review — [#255](https://github.com/malaterre/GDCM/pull/255) |
-| **GDCM** | " | OOB **write** in incomplete-palette LookupTable | 🔎 Under review — [#257](https://github.com/malaterre/GDCM/pull/257) |
-| **GDCM** | " | OOB **reads** in JPEG2000, SegmentedPalette, PDBHeader & CharLS parsers | 🔎 Under review — [#256](https://github.com/malaterre/GDCM/pull/256) · [#258](https://github.com/malaterre/GDCM/pull/258) · [#259](https://github.com/malaterre/GDCM/pull/259) · [#253](https://github.com/malaterre/GDCM/pull/253) |
-
-#### Also
-- 🚀 Contributed to a **NASA Space Apps** hackathon project (merged).
-
-<sub>Found via manual source-code audit (GDCM) and libFuzzer + AddressSanitizer (TagLib). All reported responsibly; fix PRs linked above.</sub>
+<sub>Security findings via manual source audit + libFuzzer / AddressSanitizer; all disclosed responsibly.</sub>
