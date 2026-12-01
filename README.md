@@ -10,6 +10,6 @@ I build **iOS apps** — and lately I've also been doing some **security researc
   **11 fixes across GDCM, dcm2niix and TagLib**, including a *remotely-triggerable stack buffer
   overflow*. 1 merged, the rest under review. Full write-ups →
   [**Leythertag/security-research**](https://github.com/Leythertag/security-research).
-- 🚀 **Also:** built a **NASA Space Apps Challenge** hackathon project.
+- 🚀 **Also:** [**NASA Space Apps Challenge 2026**](https://nasa-hackathon-spark1.vercel.app) — a team web app mapping satellite wildfire detections (MODIS + VIIRS, from NASA FIRMS). I built the native-pixel detections map layer and the CSV data export.
 
 <sub>Security findings via manual source audit + libFuzzer / AddressSanitizer; all disclosed responsibly.</sub>
