@@ -11,6 +11,9 @@ write and submit the fixes upstream.
 - ✅ **Discipline:** every fix is validated by recompiling the patched code under AddressSanitizer —
   the crash is gone, valid inputs still parse — and reported via responsible disclosure.
 
+> 🤖 **AI-assisted:** I work with Claude (Anthropic) to audit code and draft fixes; findings are
+> validated under AddressSanitizer and reported responsibly. Commits reflect the co-authorship.
+
 #### Selected findings
 
 | Project | Where it runs | Bug | Status |
